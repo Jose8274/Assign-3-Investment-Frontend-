@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Change the API_URL to the correct location of the backend API before deploying the app
 // Examples: 'http://localhost:8000' or 'http://127.0.0.1:8000' or 'https://yourPythonAnywhereName.pythonanywhere.com'
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = 'https://jose82704.pythonanywhere.com';
 
 export class APIService {
   constructor() {}
